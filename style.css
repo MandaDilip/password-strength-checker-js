@@ -79,3 +79,14 @@ button:hover {
     padding-left: 20px;
     line-height: 1.8;
 }
+
+.view-btn {
+    background: transparent;
+    color: #60a5fa;
+    border: 1px solid #60a5fa;
+    margin-bottom: 15px;
+}
+
+.view-btn:hover {
+    background: #334155;
+}

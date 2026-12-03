@@ -81,3 +81,16 @@ function checkPassword() {
 
     result.textContent = message;
 }
+
+function togglePassword() {
+    const password = document.getElementById("password");
+    const button = document.getElementById("toggleBtn");
+
+    if (password.type === "password") {
+        password.type = "text";
+        button.textContent = "Hide Password";
+    } else {
+        password.type = "password";
+        button.textContent = "Show Password";
+    }
+}
