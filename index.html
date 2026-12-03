@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Password Strength Checker</h1>
+        <p>Check how strong your password is.</p>
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Enter your password"
+        >
+
+        <button onclick="checkPassword()">Check Strength</button>
+
+        <div id="result"></div>
+
+        <div class="tips">
+            <h3>Password Tips</h3>
+            <ul>
+                <li>Use at least 8 characters.</li>
+                <li>Include uppercase and lowercase letters.</li>
+                <li>Include numbers and special characters.</li>
+                <li>Avoid common passwords.</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
